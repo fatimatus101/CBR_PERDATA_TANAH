@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+.venv/
+env/
+ 
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+ 
+# Checkpoint Jupyter
+.ipynb_checkpoints/
+ 
+# File sistem
+.DS_Store
+Thumbs.db
+ 
+# File sementara
+*.tmp
+*.bak

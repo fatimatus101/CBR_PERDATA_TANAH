@@ -1,0 +1,15 @@
+ERROR ANALYSIS / REJECTION ANALYSIS (PERDATA TANAH)
+============================================================
+Total unit kueri uji evaluasi       : 10
+Total kasus kegagalan top-5 retrieval: 0
+
+Rangkuman Statistik Performa Model Kueri:
+- Model tfidf_cosine: Hit@5=1.000 | Precision=1.000 | F1=1.000
+- Model svm_assisted: Hit@5=1.000 | Precision=1.000 | F1=1.000
+
+Sukses! Tidak ada sengketa tanah yang terlewat dari jajaran top-5.
+
+Rekomendasi Perbaikan Sesuai Karakteristik Perdata Tanah:
+1. Perluas cakupan kamus kata kunci agraria (sertifikat, batas tanah, girik, pipil) untuk menekan noise teks.
+2. Tingkatkan porsi data latih untuk menyeimbangkan matriks kelas pada visualisasi Confusion Matrix.
+3. Sediakan variasi kueri dari asisten dosen/dosen pertanahan untuk menguji reliabilitas riil.

@@ -1,0 +1,82 @@
+[
+  {
+    "query_id": "Q_001",
+    "query_text": "kasus pertanahan terkait rujukan hukum pasal 67 berbatasan dengan sawah ne lute/sawah ne sampe bua - sebelah timur berbatasan dengan tanah ne badi - sebelah selatan berbatasan dengan sawah ne limbong - melibatkan sengketa antara pemohon , penggugat , tergugat , termohon",
+    "ground_truth_case_id": [
+      "case_030"
+    ],
+    "ground_truth_no_perkara": "74 PK/PDT/2026"
+  },
+  {
+    "query_id": "Q_002",
+    "query_text": "kasus pertanahan terkait rujukan hukum pasal 67 khi berita acara nomor 02/akta.pdt/pk /2025/pn bkn juncto nomor 30/pdt.g/2023/pn bkn, tanggal 24 maret 2025, yaitu berupa 1. fotokopi dari aslinya berupa surat dari cam at melibatkan sengketa antara pemohon , penggugat , tergugat , termohon",
+    "ground_truth_case_id": [
+      "case_016"
+    ],
+    "ground_truth_no_perkara": "29 PK/PDT/2026"
+  },
+  {
+    "query_id": "Q_003",
+    "query_text": "kasus pertanahan terkait rujukan hukum pasal 24 khi meter persegi) yang terletak di jalan pasar pagi , nomor 136, kelurahan roa malaka, kecamatan tambora, jakarta barat , provinsi dki jakarta, dengan batas-batas halaman melibatkan sengketa antara pemohon , penggugat , tergugat , termohon",
+    "ground_truth_case_id": [
+      "case_025"
+    ],
+    "ground_truth_no_perkara": "572 K/PDT/2026"
+  },
+  {
+    "query_id": "Q_004",
+    "query_text": "kasus pertanahan terkait rujukan hukum hukum adat, hukum agraria/tanah, khi juncto perkara nomor 417/k/pdt/2002, sehingga beralasan hukum untuk dinyatakan bahwa putusan perkara perdata nomor 72/pdt.g/2013/pn pdg, juncto perkara perdata nomor 186/pdt/2014/pt pdg, juncto perkara perdata melibatkan sengketa antara pemohon , penggugat , tergugat , termohon",
+    "ground_truth_case_id": [
+      "case_018"
+    ],
+    "ground_truth_no_perkara": "461 K/PDT/2026"
+  },
+  {
+    "query_id": "Q_005",
+    "query_text": "kasus pertanahan terkait rujukan hukum pasal 67 khi dengan bantuan alat negara (polri) 6. menghukum para tergugat dalam hal ini tergugat i, tergugat ii, tergugat iii, tergugat iv, tergugat v, tergugat vi, tergugat melibatkan sengketa antara pemohon , penggugat , tergugat , termohon",
+    "ground_truth_case_id": [
+      "case_009"
+    ],
+    "ground_truth_no_perkara": "19 PK/PDT/2026"
+  },
+  {
+    "query_id": "Q_006",
+    "query_text": "kasus pertanahan terkait rujukan hukum pasal 1320 kuhperdata, pasal 1446 kuhperdata, pasal 1454 kuhperdata, pasal 1456 kuhperdata, pasal 330 kuhperdata at iv, tergugat v, tergugat vi, dan tergugat vii atas objek sengketa 6. menghukum turut tergugat i untuk tu nduk dan patuh pada seluruh isi melibatkan sengketa antara pemohon , penggugat , tergugat , termohon",
+    "ground_truth_case_id": [
+      "case_010"
+    ],
+    "ground_truth_no_perkara": "248 K/PDT/2026"
+  },
+  {
+    "query_id": "Q_007",
+    "query_text": "kasus pertanahan terkait rujukan hukum hukum adat, hukum agraria/tanah, khi hukum 5. menghukum tergugat i, tergugat ii, tergugat iii, tergugat iv dan tergugat v oleh karena itu untuk mengosongkan tanah o bjek gugat lalu secara melibatkan sengketa antara pemohon , penggugat , tergugat , termohon",
+    "ground_truth_case_id": [
+      "case_031"
+    ],
+    "ground_truth_no_perkara": "798 K/PDT/2026"
+  },
+  {
+    "query_id": "Q_008",
+    "query_text": "kasus pertanahan terkait rujukan hukum hukum adat, hukum agraria/tanah, khi luas 1960 m2 dan memiliki batas-batas yaitu - sebelah utara dahulu tanah pasini sekarang dengan kelurahan djurupata-sikap - sebelah timur dahulu jalan raya sekarang jalan melibatkan sengketa antara pemohon , penggugat , tergugat , termohon",
+    "ground_truth_case_id": [
+      "case_026"
+    ],
+    "ground_truth_no_perkara": "5752 K/PDT/2025"
+  },
+  {
+    "query_id": "Q_009",
+    "query_text": "kasus pertanahan terkait rujukan hukum hukum adat, hukum agraria/tanah, khi dengan jalan inspeksi pam 3. menyatakan bahwa objek sengketa tanah, yang di atasnya berdiri sekolah sd inpres nipa-nipa, jalan inspeksi pam, blok c.2 , nomor melibatkan sengketa antara pemohon , penggugat , tergugat , termohon",
+    "ground_truth_case_id": [
+      "case_013"
+    ],
+    "ground_truth_no_perkara": "268 K/PDT/2026"
+  },
+  {
+    "query_id": "Q_010",
+    "query_text": "kasus pertanahan terkait rujukan hukum pasal 1321 kuhperdata - selatan tanah milik dr. amir fahab muhajir, - barat tanah milik siti jamilah, adalah sah secara hukum 4. menyatakan objek sengketa perkara a quo melibatkan sengketa antara atr , pemohon , penggugat , tergugat , termohon",
+    "ground_truth_case_id": [
+      "case_001"
+    ],
+    "ground_truth_no_perkara": "1008 K/PDT/2026"
+  }
+]

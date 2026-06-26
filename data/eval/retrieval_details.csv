@@ -1,0 +1,21 @@
+query_id,method,ground_truth_case_id,retrieved_case_ids,hit,precision_at_k,recall_at_k,top_1_case_id,top_1_score
+Q_001,tfidf_cosine,case_030,"case_030, case_013, case_002, case_019, case_020",1,0.2,1.0,case_030,0.431487
+Q_002,tfidf_cosine,case_016,"case_016, case_018, case_007, case_032, case_022",1,0.2,1.0,case_016,0.52319
+Q_003,tfidf_cosine,case_025,"case_025, case_013, case_023, case_021, case_014",1,0.2,1.0,case_025,0.604706
+Q_004,tfidf_cosine,case_018,"case_018, case_019, case_022, case_006, case_007",1,0.2,1.0,case_018,0.722916
+Q_005,tfidf_cosine,case_009,"case_009, case_031, case_010, case_006, case_004",1,0.2,1.0,case_009,0.324882
+Q_006,tfidf_cosine,case_010,"case_010, case_006, case_009, case_027, case_004",1,0.2,1.0,case_010,0.32082
+Q_007,tfidf_cosine,case_031,"case_031, case_009, case_010, case_004, case_022",1,0.2,1.0,case_031,0.365532
+Q_008,tfidf_cosine,case_026,"case_026, case_013, case_020, case_025, case_030",1,0.2,1.0,case_026,0.40428
+Q_009,tfidf_cosine,case_013,"case_013, case_024, case_001, case_019, case_026",1,0.2,1.0,case_013,0.462836
+Q_010,tfidf_cosine,case_001,"case_001, case_024, case_008, case_010, case_002",1,0.2,1.0,case_001,0.490342
+Q_001,svm_assisted,case_030,"case_030, case_013, case_002, case_019, case_020",1,0.2,1.0,case_030,0.481487
+Q_002,svm_assisted,case_016,"case_016, case_018, case_007, case_022, case_011",1,0.2,1.0,case_016,0.57319
+Q_003,svm_assisted,case_025,"case_025, case_013, case_023, case_021, case_014",1,0.2,1.0,case_025,0.654706
+Q_004,svm_assisted,case_018,"case_018, case_019, case_022, case_007, case_016",1,0.2,1.0,case_018,0.772916
+Q_005,svm_assisted,case_009,"case_009, case_031, case_004, case_010, case_006",1,0.2,1.0,case_009,0.374882
+Q_006,svm_assisted,case_010,"case_010, case_009, case_027, case_004, case_031",1,0.2,1.0,case_010,0.32082
+Q_007,svm_assisted,case_031,"case_031, case_009, case_004, case_022, case_013",1,0.2,1.0,case_031,0.415532
+Q_008,svm_assisted,case_026,"case_026, case_013, case_020, case_025, case_030",1,0.2,1.0,case_026,0.40428
+Q_009,svm_assisted,case_013,"case_013, case_024, case_019, case_002, case_009",1,0.2,1.0,case_013,0.512836
+Q_010,svm_assisted,case_001,"case_001, case_024, case_008, case_002, case_028",1,0.2,1.0,case_001,0.490342
